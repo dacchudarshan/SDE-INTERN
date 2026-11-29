@@ -89,15 +89,15 @@ public class HOMEWORK
         int original = num;
         int sum = 0;
 
-        // while (num > 0) 
-        // {
+        while (num > 0) 
+        {
 
-        //     int digit = num % 10;
+            int digit = num % 10;
 
-        //     sum = sum + (digit * digit * digit);
+            sum = sum + (digit * digit * digit);
 
-        //     num = num / 10;
-        // }
+            num = num / 10;
+        }
 
         // if (sum == original) {
         //     System.out.println("Armstrong Number");
