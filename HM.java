@@ -70,13 +70,13 @@ public class HOMEWORK
             num = num / 10;
         }
 
-        // int result = 0;
+        int result = 0;
 
-        // while (reverse > 0) {
-        //     int digit = reverse % 10;
-        //     result = result * 10 + digit;
-        //     reverse = reverse / 10;
-        // }
+        while (reverse > 0) {
+            int digit = reverse % 10;
+            result = result * 10 + digit;
+            reverse = reverse / 10;
+        }
 
         // System.out.println("Output: " + result); 
 
