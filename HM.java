@@ -78,16 +78,16 @@ public class HOMEWORK
             reverse = reverse / 10;
         }
 
-        // System.out.println("Output: " + result); 
+        System.out.println("Output: " + result); 
 
-        // //4.armstrong number
-        // Scanner sc = new Scanner(System.in);
+        //4.armstrong number
+        Scanner sc = new Scanner(System.in);
 
-        // System.out.print("Enter number: ");
-        // int num = sc.nextInt();
+        System.out.print("Enter number: ");
+        int num = sc.nextInt();
 
-        // int original = num;
-        // int sum = 0;
+        int original = num;
+        int sum = 0;
 
         // while (num > 0) 
         // {
