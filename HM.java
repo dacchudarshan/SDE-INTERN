@@ -109,15 +109,15 @@ public class HOMEWORK
 
 
 
-        // //5. print 1 to 10 stop at 5 using break statement
-        //  for (int i = 1; i <= 10; i++) 
-        // {
-        //     if (i == 5) 
-        //     {
-        //         break;
-        //     }
-        //     System.out.println(i);
-        // }
+        //5. print 1 to 10 stop at 5 using break statement
+         for (int i = 1; i <= 10; i++) 
+        {
+            if (i == 5) 
+            {
+                break;
+            }
+            System.out.println(i);
+        }
 
         // // 6. print a to z using break statement
         // for (char ch = 'a'; ch <= 'z'; ch++)
