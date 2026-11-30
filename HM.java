@@ -139,16 +139,16 @@ public class HOMEWORK
         System.out.println(i);
     }
 
-    // //8.print odd 1 to 20
-    // for (int i = 1; i <= 20; i++)
-    // {
-    //     if (i % 2 == 0)
-    //     {
-    //         continue;
+    //8.print odd 1 to 20
+    for (int i = 1; i <= 20; i++)
+    {
+        if (i % 2 == 0)
+        {
+            continue;
 
-    //     }
-    //     System.out.println(i);
-    // }
+        }
+        System.out.println(i);
+    }
     
     // //9. print *** AAA 123 
     // System.out.println("***");
