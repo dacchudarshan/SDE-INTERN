@@ -119,15 +119,15 @@ public class HOMEWORK
             System.out.println(i);
         }
 
-        // // 6. print a to z using break statement
-        // for (char ch = 'a'; ch <= 'z'; ch++)
-        // {
-        //     if (ch == 'z')
-        //     {
-        //         break;
-        //     }
-        //     System.out.println(ch);
-        //     }
+        // 6. print a to z using break statement
+        for (char ch = 'a'; ch <= 'z'; ch++)
+        {
+            if (ch == 'z')
+            {
+                break;
+            }
+            System.out.println(ch);
+            }
 
     // //7. print even 1 to 20
     // for (int i = 1; i <= 20; i++) 
