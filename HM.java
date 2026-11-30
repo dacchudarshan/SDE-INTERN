@@ -99,12 +99,13 @@ public class HOMEWORK
             num = num / 10;
         }
 
-        // if (sum == original) {
-        //     System.out.println("Armstrong Number");
-        // } 
-        // else 
-        //     {
-        //     System.out.println("Not Armstrong Number");
+        if (sum == original) 
+        {
+            System.out.println("Armstrong Number");
+        } 
+        else 
+            {
+            System.out.println("Not Armstrong Number");
 
 
 
