@@ -150,14 +150,14 @@ public class HOMEWORK
         System.out.println(i);
     }
     
-    // //9. print *** AAA 123 
-    // System.out.println("***");
-    // System.out.println("AAA");
-    // System.out.println("123");
-    //    String a = "***";
-    //     String b = "AAA";
-    //     String c = "123";
-    //System.out.println(a + "\n" + b + "\n" + c);  
+    //9. print *** AAA 123 
+    System.out.println("***");
+    System.out.println("AAA");
+    System.out.println("123");
+       String a = "***";
+        String b = "AAA";
+        String c = "123";
+    System.out.println(a + "\n" + b + "\n" + c);  
 
 
 
