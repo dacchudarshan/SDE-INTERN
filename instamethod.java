@@ -11,7 +11,7 @@ public class instamethod
     }   
        
     // Method to display values         
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         int a = 10, b = 20;
         instamethod m = new instamethod();

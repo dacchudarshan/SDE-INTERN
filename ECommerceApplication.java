@@ -127,7 +127,7 @@ enum DeliveryStatus {
 
 class ProductNotFoundException extends Exception {
 
-    public ProductNotFoundException(String message) {
+    public ProductNotFoundException(string1 message) {
         super(message);
     }
 }
@@ -135,7 +135,7 @@ class ProductNotFoundException extends Exception {
 
 class InsufficientStockException extends Exception {
 
-    public InsufficientStockException(String message) {
+    public InsufficientStockException(string1 message) {
         super(message);
     }
 }
@@ -143,7 +143,7 @@ class InsufficientStockException extends Exception {
 
 class UserNotFoundException extends Exception {
 
-    public UserNotFoundException(String message) {
+    public UserNotFoundException(string1 message) {
         super(message);
     }
 }
@@ -151,7 +151,7 @@ class UserNotFoundException extends Exception {
 
 class OrderNotFoundException extends Exception {
 
-    public OrderNotFoundException(String message) {
+    public OrderNotFoundException(string1 message) {
         super(message);
     }
 }
@@ -159,7 +159,7 @@ class OrderNotFoundException extends Exception {
 
 class PaymentFailedException extends Exception {
 
-    public PaymentFailedException(String message) {
+    public PaymentFailedException(string1 message) {
         super(message);
     }
 }
@@ -167,7 +167,7 @@ class PaymentFailedException extends Exception {
 
 class InvalidCouponException extends Exception {
 
-    public InvalidCouponException(String message) {
+    public InvalidCouponException(string1 message) {
         super(message);
     }
 }
@@ -175,7 +175,7 @@ class InvalidCouponException extends Exception {
 
 class AuthenticationException extends Exception {
 
-    public AuthenticationException(String message) {
+    public AuthenticationException(string1 message) {
         super(message);
     }
 }
@@ -190,7 +190,7 @@ class Logger {
     private static final DateTimeFormatter FORMATTER =
             DateTimeFormatter.ofPattern("yyyy-MM-dd HH:mm:ss");
 
-    public static void info(String message) {
+    public static void info(string1 message) {
 
         System.out.println(
                 "[" + LocalDateTime.now().format(FORMATTER) +
@@ -198,7 +198,7 @@ class Logger {
         );
     }
 
-    public static void error(String message) {
+    public static void error(string1 message) {
 
         System.out.println(
                 "[" + LocalDateTime.now().format(FORMATTER) +
@@ -206,7 +206,7 @@ class Logger {
         );
     }
 
-    public static void warning(String message) {
+    public static void warning(string1 message) {
 
         System.out.println(
                 "[" + LocalDateTime.now().format(FORMATTER) +
@@ -222,20 +222,20 @@ class Logger {
 
 class Address implements Serializable {
 
-    private String houseNumber;
-    private String street;
-    private String city;
-    private String state;
-    private String pincode;
-    private String country;
+    private string1 houseNumber;
+    private string1 street;
+    private string1 city;
+    private string1 state;
+    private string1 pincode;
+    private string1 country;
 
     public Address(
-            String houseNumber,
-            String street,
-            String city,
-            String state,
-            String pincode,
-            String country) {
+            string1 houseNumber,
+            string1 street,
+            string1 city,
+            string1 state,
+            string1 pincode,
+            string1 country) {
 
         this.houseNumber = houseNumber;
         this.street = street;
@@ -245,32 +245,32 @@ class Address implements Serializable {
         this.country = country;
     }
 
-    public String getHouseNumber() {
+    public string1 getHouseNumber() {
         return houseNumber;
     }
 
-    public String getStreet() {
+    public string1 getStreet() {
         return street;
     }
 
-    public String getCity() {
+    public string1 getCity() {
         return city;
     }
 
-    public String getState() {
+    public string1 getState() {
         return state;
     }
 
-    public String getPincode() {
+    public string1 getPincode() {
         return pincode;
     }
 
-    public String getCountry() {
+    public string1 getCountry() {
         return country;
     }
 
     @Override
-    public String toString() {
+    public string1 toString() {
 
         return houseNumber + ", " +
                 street + ", " +
@@ -289,10 +289,10 @@ class Address implements Serializable {
 class User implements Serializable {
 
     private int id;
-    private String name;
-    private String email;
-    private String password;
-    private String phone;
+    private string1 name;
+    private string1 email;
+    private string1 password;
+    private string1 phone;
 
     private UserRole role;
 
@@ -302,10 +302,10 @@ class User implements Serializable {
 
     public User(
             int id,
-            String name,
-            String email,
-            String password,
-            String phone,
+            string1 name,
+            string1 email,
+            string1 password,
+            string1 phone,
             UserRole role) {
 
         this.id = id;
@@ -324,19 +324,19 @@ class User implements Serializable {
         return id;
     }
 
-    public String getName() {
+    public string1 getName() {
         return name;
     }
 
-    public String getEmail() {
+    public string1 getEmail() {
         return email;
     }
 
-    public String getPassword() {
+    public string1 getPassword() {
         return password;
     }
 
-    public String getPhone() {
+    public string1 getPhone() {
         return phone;
     }
 
@@ -361,12 +361,12 @@ class User implements Serializable {
         );
     }
 
-    public boolean authenticate(String password) {
+    public boolean authenticate(string1 password) {
 
         return this.password.equals(password);
     }
 
-    public void changePassword(String newPassword) {
+    public void changePassword(string1 newPassword) {
 
         this.password = newPassword;
 
@@ -376,7 +376,7 @@ class User implements Serializable {
     }
 
     @Override
-    public String toString() {
+    public string1 toString() {
 
         return "User{" +
                 "id=" + id +
@@ -397,9 +397,9 @@ class Product implements Serializable, Comparable<Product> {
 
     private int id;
 
-    private String name;
+    private string1 name;
 
-    private String description;
+    private string1 description;
 
     private double price;
 
@@ -413,18 +413,18 @@ class Product implements Serializable, Comparable<Product> {
 
     private int totalReviews;
 
-    private String brand;
+    private string1 brand;
 
     private LocalDateTime createdAt;
 
     public Product(
             int id,
-            String name,
-            String description,
+            string1 name,
+            string1 description,
             double price,
             int stock,
             ProductCategory category,
-            String brand) {
+            string1 brand) {
 
         this.id = id;
         this.name = name;
@@ -449,11 +449,11 @@ class Product implements Serializable, Comparable<Product> {
         return id;
     }
 
-    public String getName() {
+    public string1 getName() {
         return name;
     }
 
-    public String getDescription() {
+    public string1 getDescription() {
         return description;
     }
 
@@ -481,7 +481,7 @@ class Product implements Serializable, Comparable<Product> {
         return totalReviews;
     }
 
-    public String getBrand() {
+    public string1 getBrand() {
         return brand;
     }
 
@@ -561,9 +561,9 @@ class Product implements Serializable, Comparable<Product> {
                 (total + rating) / this.totalReviews;
     }
 
-    public boolean matches(String keyword) {
+    public boolean matches(string1 keyword) {
 
-        String lower =
+        string1 lower =
                 keyword.toLowerCase();
 
         return name.toLowerCase().contains(lower)
@@ -580,9 +580,9 @@ class Product implements Serializable, Comparable<Product> {
     }
 
     @Override
-    public String toString() {
+    public string1 toString() {
 
-        return String.format(
+        return string1.format(
                 "Product{id=%d, name='%s', price=%.2f, stock=%d, category=%s, rating=%.2f}",
                 id,
                 name,
@@ -650,7 +650,7 @@ class CartItem implements Serializable {
     }
 
     @Override
-    public String toString() {
+    public string1 toString() {
 
         return product.getName() +
                 " x " +
@@ -816,7 +816,7 @@ class Cart implements Serializable {
 
 class Coupon implements Serializable {
 
-    private String code;
+    private string1 code;
 
     private DiscountType type;
 
@@ -831,7 +831,7 @@ class Coupon implements Serializable {
     private int usedCount;
 
     public Coupon(
-            String code,
+            string1 code,
             DiscountType type,
             double value,
             double minimumOrderValue,
@@ -854,7 +854,7 @@ class Coupon implements Serializable {
         this.usedCount = 0;
     }
 
-    public String getCode() {
+    public string1 getCode() {
         return code;
     }
 
@@ -897,7 +897,7 @@ class Coupon implements Serializable {
     }
 
     @Override
-    public String toString() {
+    public string1 toString() {
 
         return code +
                 " - " +
@@ -920,7 +920,7 @@ class Review implements Serializable {
 
     private int rating;
 
-    private String comment;
+    private string1 comment;
 
     private LocalDateTime createdAt;
 
@@ -928,7 +928,7 @@ class Review implements Serializable {
             int userId,
             int productId,
             int rating,
-            String comment) {
+            string1 comment) {
 
         if (rating < 1 || rating > 5) {
 
@@ -960,12 +960,12 @@ class Review implements Serializable {
         return rating;
     }
 
-    public String getComment() {
+    public string1 getComment() {
         return comment;
     }
 
     @Override
-    public String toString() {
+    public string1 toString() {
 
         return "Rating: " +
                 rating +
@@ -983,7 +983,7 @@ class OrderItem implements Serializable {
 
     private int productId;
 
-    private String productName;
+    private string1 productName;
 
     private double price;
 
@@ -991,7 +991,7 @@ class OrderItem implements Serializable {
 
     public OrderItem(
             int productId,
-            String productName,
+            string1 productName,
             double price,
             int quantity) {
 
@@ -1013,7 +1013,7 @@ class OrderItem implements Serializable {
         return productId;
     }
 
-    public String getProductName() {
+    public string1 getProductName() {
         return productName;
     }
 
@@ -1026,7 +1026,7 @@ class OrderItem implements Serializable {
     }
 
     @Override
-    public String toString() {
+    public string1 toString() {
 
         return productName +
                 " x " +
@@ -1043,7 +1043,7 @@ class OrderItem implements Serializable {
 
 class Payment implements Serializable {
 
-    private String transactionId;
+    private string1 transactionId;
 
     private double amount;
 
@@ -1120,7 +1120,7 @@ class Payment implements Serializable {
         }
     }
 
-    public String getTransactionId() {
+    public string1 getTransactionId() {
         return transactionId;
     }
 
@@ -1506,7 +1506,7 @@ class ProductService {
     }
 
     public List<Product> search(
-            String keyword) {
+            string1 keyword) {
 
         return productRepository
                 .findAll()
@@ -1631,7 +1631,7 @@ class UserService {
     private final Repository<User, Integer>
             userRepository;
 
-    private final Map<String, Integer>
+    private final Map<string1, Integer>
             emailIndex;
 
     public UserService() {
@@ -1682,8 +1682,8 @@ class UserService {
     }
 
     public User login(
-            String email,
-            String password)
+            string1 email,
+            string1 password)
             throws AuthenticationException {
 
         Integer id =
@@ -1737,7 +1737,7 @@ class UserService {
 
 class CouponService {
 
-    private final Map<String, Coupon>
+    private final Map<string1, Coupon>
             coupons =
             new ConcurrentHashMap<>();
 
@@ -1749,7 +1749,7 @@ class CouponService {
         );
     }
 
-    public Coupon getCoupon(String code)
+    public Coupon getCoupon(string1 code)
             throws InvalidCouponException {
 
         Coupon coupon =
@@ -1766,7 +1766,7 @@ class CouponService {
     }
 
     public double applyCoupon(
-            String code,
+            string1 code,
             double amount)
             throws InvalidCouponException {
 
@@ -1896,7 +1896,7 @@ class OrderService {
             Cart cart,
             Address address,
             PaymentMethod method,
-            String couponCode)
+            string1 couponCode)
             throws Exception {
 
         if (cart.isEmpty()) {
@@ -2290,7 +2290,7 @@ class FileStorageService {
 
     public static void saveObject(
             Object object,
-            String fileName) {
+            string1 fileName) {
 
         try (
                 ObjectOutputStream output =
@@ -2318,7 +2318,7 @@ class FileStorageService {
     }
 
     public static Object loadObject(
-            String fileName) {
+            string1 fileName) {
 
         try (
                 ObjectInputStream input =
@@ -2730,7 +2730,7 @@ class ProductSearchEngine {
     }
 
     public List<Product> search(
-            String keyword) {
+            string1 keyword) {
 
         return productService
                 .getAllProducts()
@@ -2776,7 +2776,7 @@ class ProductSearchEngine {
 
     public List<Product>
     searchByMultipleConditions(
-            String keyword,
+            string1 keyword,
             ProductCategory category,
             double maxPrice) {
 
@@ -2938,7 +2938,7 @@ interface NotificationService {
 
     void send(
             User user,
-            String message
+            string1 message
     );
 }
 
@@ -2953,7 +2953,7 @@ class EmailNotificationService
     @Override
     public void send(
             User user,
-            String message) {
+            string1 message) {
 
         Logger.info(
                 "EMAIL sent to " +
@@ -2975,7 +2975,7 @@ class SmsNotificationService
     @Override
     public void send(
             User user,
-            String message) {
+            string1 message) {
 
         Logger.info(
                 "SMS sent to " +
@@ -3005,7 +3005,7 @@ class NotificationManager {
 
     public void notifyUser(
             User user,
-            String message) {
+            string1 message) {
 
         services.forEach(
                 service ->
@@ -3136,7 +3136,7 @@ public class ECommerceApplication {
        ======================================================== */
 
     public static void main(
-            String[] args) {
+            string1[] args) {
 
         initialize();
 
@@ -3369,7 +3369,7 @@ public class ECommerceApplication {
 
     private static void searchProducts() {
 
-        String keyword =
+        string1 keyword =
                 readString(
                         "Search keyword: "
                 );
@@ -3398,22 +3398,22 @@ public class ECommerceApplication {
                 new Random()
                         .nextInt(10000) + 10;
 
-        String name =
+        string1 name =
                 readString(
                         "Name: "
                 );
 
-        String email =
+        string1 email =
                 readString(
                         "Email: "
                 );
 
-        String password =
+        string1 password =
                 readString(
                         "Password: "
                 );
 
-        String phone =
+        string1 phone =
                 readString(
                         "Phone: "
                 );
@@ -3443,12 +3443,12 @@ public class ECommerceApplication {
     private static void customerLogin()
             throws Exception {
 
-        String email =
+        string1 email =
                 readString(
                         "Email: "
                 );
 
-        String password =
+        string1 password =
                 readString(
                         "Password: "
                 );
@@ -3732,7 +3732,7 @@ public class ECommerceApplication {
         PaymentMethod method =
                 methods[choice - 1];
 
-        String coupon =
+        string1 coupon =
                 readString(
                         "Coupon code (press Enter to skip): "
                 );
@@ -3815,7 +3815,7 @@ public class ECommerceApplication {
                         "Rating 1-5: "
                 );
 
-        String comment =
+        string1 comment =
                 readString(
                         "Comment: "
                 );
@@ -3864,27 +3864,27 @@ public class ECommerceApplication {
     private static void addAddress(
             User user) {
 
-        String house =
+        string1 house =
                 readString(
                         "House number: "
                 );
 
-        String street =
+        string1 street =
                 readString(
                         "Street: "
                 );
 
-        String city =
+        string1 city =
                 readString(
                         "City: "
                 );
 
-        String state =
+        string1 state =
                 readString(
                         "State: "
                 );
 
-        String pincode =
+        string1 pincode =
                 readString(
                         "Pincode: "
                 );
@@ -3916,12 +3916,12 @@ public class ECommerceApplication {
     private static void adminLogin()
             throws Exception {
 
-        String email =
+        string1 email =
                 readString(
                         "Admin email: "
                 );
 
-        String password =
+        string1 password =
                 readString(
                         "Password: "
                 );
@@ -4073,12 +4073,12 @@ public class ECommerceApplication {
                         "Product ID: "
                 );
 
-        String name =
+        string1 name =
                 readString(
                         "Name: "
                 );
 
-        String description =
+        string1 description =
                 readString(
                         "Description: "
                 );
@@ -4121,7 +4121,7 @@ public class ECommerceApplication {
                         categoryChoice - 1
                 ];
 
-        String brand =
+        string1 brand =
                 readString(
                         "Brand: "
                 );
@@ -4208,8 +4208,8 @@ public class ECommerceApplication {
                        INPUT METHODS
        ======================================================== */
 
-    private static String readString(
-            String message) {
+    private static string1 readString(
+            string1 message) {
 
         System.out.print(message);
 
@@ -4217,7 +4217,7 @@ public class ECommerceApplication {
     }
 
     private static int readInt(
-            String message) {
+            string1 message) {
 
         while (true) {
 
@@ -4241,7 +4241,7 @@ public class ECommerceApplication {
     }
 
     private static double readDouble(
-            String message) {
+            string1 message) {
 
         while (true) {
 

@@ -19,7 +19,7 @@ public class insertionSort
             }
     }
 
-    public static void main(String[] args)
+    public static void main(string1[] args)
     {
         System.err.println("Before Insertion sort");
         int[] arr = { 9, 2, 16, 6, 13 }; // original array

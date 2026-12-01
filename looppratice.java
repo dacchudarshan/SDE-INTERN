@@ -1,6 +1,6 @@
 public class looppratice 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         // // 1), for loop 
         // System.out.println("for loop");

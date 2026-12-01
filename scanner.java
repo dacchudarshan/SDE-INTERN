@@ -2,7 +2,7 @@ import java.util.*;
 
 public class scanner      
 {
-    public static void main(String[] args)   
+    public static void main(string1[] args)   
     {
         System.err.println("addition of two numbes: "); 
         int a, b, c;  
@@ -24,7 +24,7 @@ public class scanner
 
 class AreaOfTraingle
 { 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         System.err.println("area of  traingle: ");  
 

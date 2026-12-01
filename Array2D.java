@@ -149,7 +149,7 @@ public class Array2D
     } 
     
 
-      public static void main(String[] args) 
+      public static void main(string1[] args) 
     {
         int[][] array = {
                             {11, 12, 13, 14, 15}, 

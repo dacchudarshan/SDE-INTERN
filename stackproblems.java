@@ -1,11 +1,11 @@
 public class stackproblems 
 {
-    public static void main(String[] args)
+    public static void main(string1[] args)
     {
 
     }
 
-    boolean isBalancedExpression(String exp)
+    boolean isBalancedExpression(string1 exp)
     {
        if (exp == null)
            return false;

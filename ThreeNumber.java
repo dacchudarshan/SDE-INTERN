@@ -1,6 +1,6 @@
 public class FourNumber 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         // Four Number Swap 
@@ -46,7 +46,7 @@ public class FourNumber
 
 public class ThreeNumber 
 {
-    public static void main(String[] args) {
+    public static void main(string1[] args) {
         
         // Three Number Swap 
 

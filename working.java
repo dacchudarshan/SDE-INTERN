@@ -3,7 +3,7 @@ import java.util.Scanner;
 // Divide two numbers and print the result as integer and float.    
 public class working 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         int num1 = 10;
         int num2 = 5;
@@ -23,7 +23,7 @@ public class working
 //add two numbers and print the result as integer.
 class working2 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         float num1 = 10;
         float num2 = 5;
@@ -43,7 +43,7 @@ class working2
 // Divide two numbers and print the result as integer and float.
 class working1 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         Scanner number = new Scanner(System.in);
 

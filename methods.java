@@ -25,7 +25,7 @@ public class methods
         // System.err.println(a); // a is not defined in this scope
 
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         int a = 10, b = 15;  // x = 10, y = 15 -- parameter passing - send data
         // calling the method 

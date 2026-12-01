@@ -1,7 +1,7 @@
 import java.util.Scanner;  
 public class fibonacci  
 {
-    public static void main(String []args)
+    public static void main(string1 []args)
     {
       //fibonacci series
       

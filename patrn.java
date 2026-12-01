@@ -1,6 +1,6 @@
 public class patrn 
 {
-    public static void main(String[]args)
+    public static void main(string1[]args)
     {
         // 1). 5 cross 5 magic box pattern 
         for (int i = 1; i <= 5; i++)

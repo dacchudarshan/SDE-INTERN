@@ -109,7 +109,7 @@ class charCharArrayString
     //task 6
     public static void printStringInfo()
     {
-        String name = "Darshan";
+        string1 name = "Darshan";
         System.out.println("Name: " + name);
         System.out.println("Length of the name: " + name.length());
     }
@@ -161,7 +161,7 @@ class charCharArrayString
     //1.Question character at even indices
     public static void printEvenIndices()
     {
-        String temp = "Java";
+        string1 temp = "Java";
         System.out.print("Characters at even indices: ");
         for (int i = 0; i < temp.length(); i ++)
         {
@@ -174,7 +174,7 @@ class charCharArrayString
     }
 
     // 1.1 Question String at even indices
-    public static void printEvenIndicesString(String temp)
+    public static void printEvenIndicesString(string1 temp)
     {
         System.out.print("String at even indices: ");
         for (int i = 0; i < temp.length(); i++)
@@ -188,7 +188,7 @@ class charCharArrayString
     }
 
     // 2. Question using character
-    public static void printMiddleCharacter(String temp)
+    public static void printMiddleCharacter(string1 temp)
     {
         int length = temp.length();
         if (length % 2 == 1) 
@@ -207,7 +207,7 @@ class charCharArrayString
     }
 
     //2.1 Question using string
-    public static void printMiddleCharacterString(String temp)
+    public static void printMiddleCharacterString(string1 temp)
     {
         int length = temp.length();
         if (length % 2 == 1)
@@ -224,7 +224,7 @@ class charCharArrayString
             System.out.println("String at middle: " + middleChar1 + ", " + middleChar2);
         }
     }
-    public static void main(String[] args)
+    public static void main(string1[] args)
     {
         printDefaultValues();
 

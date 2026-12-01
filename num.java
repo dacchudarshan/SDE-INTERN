@@ -1,7 +1,7 @@
 import java.util.Scanner;
 public class num
 {
-    public static void main(String[] args)
+    public static void main(string1[] args)
     {
         Scanner sc = new Scanner(System.in);
 

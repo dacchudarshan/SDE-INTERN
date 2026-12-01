@@ -1,7 +1,7 @@
 import java.util.Scanner;  
 public class condition   
 {
-    public static void main(String [] args)
+    public static void main(string1 [] args)
     {
         byte a = 20;
         byte b = 12;  
@@ -17,7 +17,7 @@ public class condition
         Scanner sc = new Scanner(System.in);
 
         System.out.print("Enter the Number : ");
-        String num=sc.next(); // "127" --> word
+        string1 num=sc.next(); // "127" --> word
         boolean binary = true; // assume that the number is octal 
         boolean octal = true;
         boolean decimal = true;

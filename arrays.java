@@ -21,7 +21,7 @@
 // given a array and differne smallest and largest
 class Difference 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         int[] arr = {4, 10, 26, 1, 5}; //initialize array
 

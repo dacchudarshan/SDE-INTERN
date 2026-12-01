@@ -4,7 +4,7 @@ import java.util.Arrays;
 public class Array   
     
 {
-    public static void main(String[]args)
+    public static void main(string1[]args)
     {
        // int arr[5]; wrong
     //    int arr[]= new int[5];
@@ -43,7 +43,7 @@ class Array1
     {
         System.err.println("hello");
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
        A();
     }
@@ -51,7 +51,7 @@ class Array1
 
 class operators
 {
-    public static void main(String[] args)
+    public static void main(string1[] args)
     {
         System.err.println("");
         int a = 10;

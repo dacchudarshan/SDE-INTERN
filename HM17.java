@@ -6,7 +6,7 @@ public class HM17
         return a + b;
     }
 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call static method using class name
         int sum = add(10, 40);
@@ -20,7 +20,7 @@ public class HM17
         return a + b;
     }   
  
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call instance method using object
         HM17 darshu = new HM17(); // create object of class
@@ -36,7 +36,7 @@ public class HM17
         return a * a;  //10*10=100
     } 
 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call static method using class name
         int square = square(10); 
@@ -50,7 +50,7 @@ public class HM17
         return a * a;  //10*10=100
     }
 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call instance method using object
         HM17 darshu = new HM17(); // create object of class
@@ -69,7 +69,7 @@ public class HM17
             System.out.println(a+" is odd number"); 
 
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call static method using class name
         EvenOdd(10); //10 is even number
@@ -86,7 +86,7 @@ public class HM17
             System.out.println(a+" is odd number"); 
 
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call instance method using object
         HM17 darshu = new HM17(); // create object of class 
@@ -106,7 +106,7 @@ public class HM17
         else
             return c;
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call static method using class name
         int max = maxOfThree(40, 20, 5);
@@ -125,7 +125,7 @@ public class HM17
         else
             return c;
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call instance method using object
         HM17 darshu = new HM17(); // create object of class 
@@ -145,7 +145,7 @@ public class HM17
         }
         return count;
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call static method using class name
         int count = countDigits(12345);
@@ -164,7 +164,7 @@ public class HM17
         }
         return count;
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //call instance method using object
         HM17 darshu = new HM17(); // create object of class
@@ -186,7 +186,7 @@ public class HM17
         }
         return original == reverse; // check if original number is equal to reverse number
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         //call static method using class name
@@ -224,7 +224,7 @@ public class HM17
             System.out.println( " is not a palindrome number");
     }
 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
         {
             //call instance method using object
             HM17 darshu = new HM17(); // create object of class 

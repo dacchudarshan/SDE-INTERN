@@ -1,7 +1,7 @@
 //second to time not include days 
 public class SecondsToTime 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         int totalSeconds = 2600;  
@@ -19,7 +19,7 @@ public class SecondsToTime
 //sec to time include days 
 class SecondsTodays
 {
-       public static void main(String[] args) 
+       public static void main(string1[] args) 
     {
 
         int totalSeconds = 90061;
@@ -39,7 +39,7 @@ class SecondsTodays
 // reverse 3 digit number
 class reverasnumber
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         int a = 527;
 
@@ -56,7 +56,7 @@ class reverasnumber
 //exact digits from a number 786
 class Digits 
 {
-    public static void main(String[] args)
+    public static void main(string1[] args)
     {
 
         int a = 786;
@@ -76,7 +76,7 @@ class Digits
 //add digits 482
 class AddDigits 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         int a = 482;
@@ -94,7 +94,7 @@ class AddDigits
 // converts days into years and two months 550;
 class DaysToYearsMonths 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         int totalDays = 550;
@@ -121,7 +121,7 @@ class DaysToYearsMonths
 // cinema seat booking
 class CinemaSeats 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         int audience = 130;
@@ -143,7 +143,7 @@ class StackOverflow {
         show(); // Method calls itself again
     }
 
-    public static void main(String[] args) {
+    public static void main(string1[] args) {
         show();
     }
 }
@@ -151,7 +151,7 @@ class StackOverflow {
 // cinima tikect booking
 class CinemaSeatingArrangement 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         int audience = 125;

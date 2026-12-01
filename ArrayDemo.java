@@ -1,6 +1,6 @@
 public class ArrayDemo
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         MyArray myArray = new MyArray();
         System.err.println("initial Array");

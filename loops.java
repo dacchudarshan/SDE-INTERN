@@ -1,6 +1,6 @@
 public class loops 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         // forward 1 step
         for(int index = 1; index <= 5; index++) 

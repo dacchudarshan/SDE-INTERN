@@ -1,7 +1,7 @@
 import java.util.Scanner; 
 public class octal 
 { 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {   
         // //octal number checking 
         // Scanner sc = new Scanner(System.in);

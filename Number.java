@@ -3,7 +3,7 @@ import java.util.*;
 
 public class Number
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         Scanner sc = new Scanner(System.in); 
  
@@ -17,7 +17,7 @@ public class Number
         int choice = sc.nextInt();
 
         System.out.print("Enter the number: ");
-        String number = sc.next();
+        string1 number = sc.next();
 
         int decimal;
 
@@ -52,7 +52,7 @@ public class Number
            return;
         }
          
-        String binary = Integer.toBinaryString(decimal);
+        string1 binary = Integer.toBinaryString(decimal);
 
         System.out.println("Decimal = " + decimal);
         System.out.println("Binary = " + binary);

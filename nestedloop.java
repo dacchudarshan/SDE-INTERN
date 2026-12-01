@@ -3,7 +3,7 @@
 
 public class nestedloop 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         // Outer loop for rows
@@ -36,7 +36,7 @@ public class nestedloop
 
 class BreakAndCont
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         // Break statement
         for (int i = 1; i <= 10; i++)

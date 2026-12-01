@@ -148,7 +148,7 @@ class KeyCount
         }
         System.out.println("Count of key 20: " + count);
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         count(20, 10, 30, 20, 40, 20);
     }

@@ -1,8 +1,8 @@
 public class learnStrings 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
-        String name = "Hello, World!";
+        string1 name = "Hello, World!";
         System.out.println(name);
     }
 }

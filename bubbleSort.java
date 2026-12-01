@@ -22,7 +22,7 @@ public class bubbleSort
                 }
     }
 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         System.out.println("Original array: ");
         // printArray(new int[]{5,4,3,2,1}); //print original array

@@ -113,7 +113,7 @@ public class ArrayPractice
     }
 
 
-    public static void main(String[] args)
+    public static void main(string1[] args)
     {
         // Create object
         ArrayPractice obj = new ArrayPractice();

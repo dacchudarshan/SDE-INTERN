@@ -1,7 +1,7 @@
 public class daimand   
     
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         int n = 5; // Number of rows for the diamond shape
 

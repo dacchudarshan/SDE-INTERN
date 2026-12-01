@@ -55,7 +55,7 @@ public class EvenOdd
         else
             System.out.println(a+" is odd number");
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         Scanner sc = new Scanner(System.in);
         System.out.println("Enter a number: ");

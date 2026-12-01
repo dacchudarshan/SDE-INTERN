@@ -5,7 +5,7 @@ public class JavaPracticeWorkbook
 
     static Scanner sc = new Scanner(System.in);
 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         // 1
@@ -176,10 +176,10 @@ public class JavaPracticeWorkbook
     {
 
         System.out.print("Enter username: ");
-        String username = sc.next();
+        string1 username = sc.next();
 
         System.out.print("Enter password: ");
-        String password = sc.next();
+        string1 password = sc.next();
 
         if (username.equals("admin") &&
             password.equals("java123"))
@@ -518,7 +518,7 @@ public class JavaPracticeWorkbook
     {
 
         System.out.print("Enter student name: ");
-        String name = sc.next();
+        string1 name = sc.next();
 
         System.out.println("Enter five marks:");
 
@@ -542,7 +542,7 @@ public class JavaPracticeWorkbook
                            grade(percentage));
     }
 
-    static String grade(int percentage) 
+    static string1 grade(int percentage) 
     {
 
         if (percentage >= 90)
@@ -684,7 +684,7 @@ public class JavaPracticeWorkbook
     static void librarySearch() 
     {
 
-        String[] books = 
+        string1[] books = 
         {
             "Java",
             "Python",
@@ -694,7 +694,7 @@ public class JavaPracticeWorkbook
         };
 
         System.out.print("Enter book name: ");
-        String search = sc.next();
+        string1 search = sc.next();
 
         boolean found = false;
 
@@ -802,7 +802,7 @@ public class JavaPracticeWorkbook
     {
 
         System.out.print("Enter student name: ");
-        String name = sc.next();
+        string1 name = sc.next();
 
         System.out.println("Enter five marks:");
 
@@ -913,8 +913,8 @@ public class JavaPracticeWorkbook
     static void loginSystem() 
     {
 
-        String correctUser = "admin";
-        String correctPass = "java123";
+        string1 correctUser = "admin";
+        string1 correctPass = "java123";
 
         boolean success = false;
 
@@ -922,10 +922,10 @@ public class JavaPracticeWorkbook
             {
 
             System.out.print("Username: ");
-            String user = sc.next();
+            string1 user = sc.next();
 
             System.out.print("Password: ");
-            String pass = sc.next();
+            string1 pass = sc.next();
 
             if (user.equals(correctUser) &&
                 pass.equals(correctPass)) 

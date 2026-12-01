@@ -1,6 +1,6 @@
 public class reverse 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
     
         int number = -123; // Number to be reversed

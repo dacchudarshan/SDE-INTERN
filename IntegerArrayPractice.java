@@ -343,7 +343,7 @@ public class IntegerArrayPractice
             }
     }
 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         IntegerArrayPractice obj = new IntegerArrayPractice();
 

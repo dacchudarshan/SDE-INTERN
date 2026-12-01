@@ -1,6 +1,6 @@
 public class loopinsideloop 
 {
-    public static void main(String []args)
+    public static void main(string1 []args)
     {
         //1).  while inside while
         System.err.println("");

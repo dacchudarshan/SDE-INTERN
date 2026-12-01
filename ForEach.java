@@ -101,7 +101,7 @@ class Search
         }
         return false;
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         int arr[] = {10, 20, 30, 40, 50};
         System.out.println(searchElement(arr, 30)); // Output: true

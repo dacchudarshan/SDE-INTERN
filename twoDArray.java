@@ -48,7 +48,7 @@ public class twoDArray
         }
     }
 
-    public static void main(String[] args)
+    public static void main(string1[] args)
     {
         int[][] A = {{3,5,6},{7,6,2},{4,8,1}};
         

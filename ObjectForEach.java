@@ -26,7 +26,7 @@ public class ObjectForEach
         else 
             return y;
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         //object 1
         ObjectForEach obj1 = new ObjectForEach();

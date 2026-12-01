@@ -21,7 +21,7 @@ public class asciiReturn
             return result;
         }
 
-        public static void main(String[] args) 
+        public static void main(string1[] args) 
         {
             char[] arr = {'c', 'o', 'd', 'e'};
             char[] output = convertLowercaseToUppercase(arr);

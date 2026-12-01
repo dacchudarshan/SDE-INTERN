@@ -36,7 +36,7 @@ class Solution
         return new int[]{vowels, consonants};
     }
 
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     { 
         char[] letters = {'A', 'p', 'P', 'l', 'e'};
 

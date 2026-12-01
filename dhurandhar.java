@@ -46,9 +46,9 @@ public class dhurandhar
     }
 
     //encripted
-    static String encrypt(String message)
+    static string1 encrypt(string1 message)
     {
-        String result = "";
+        string1 result = "";
 
         for (int i = 0; i < message.length(); i++)
         {
@@ -59,9 +59,9 @@ public class dhurandhar
         return result;
     }
     //decripted
-    static String decrypt(String message)
+    static string1 decrypt(string1 message)
     {
-        String result = "";
+        string1 result = "";
 
         for (int i = 0; i < message.length(); i++)
         {
@@ -81,16 +81,16 @@ public class dhurandhar
         }
     }
 
-    public static void main(String[] args)
+    public static void main(string1[] args)
     {
-        String msg = "Hi Hamza, How are you?";
+        string1 msg = "Hi Hamza, How are you?";
         char[] message = msg.toCharArray();
 
         print(message);
 
-        String encrypted = encrypt(msg);
+        string1 encrypted = encrypt(msg);
 
-        String Decripted = decrypt(msg);
+        string1 Decripted = decrypt(msg);
 
         System.err.println("\nEncrypted : " + encrypted);
         System.err.println("Decripted : "+ Decripted);

@@ -1,7 +1,7 @@
 import java.util.Scanner; 
 public class patterens1 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         // print the number in reverse order 
         Scanner sc = new Scanner(System.in);

@@ -30,7 +30,7 @@ public class Problemarray
             }
         }
     }
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         int arrary [] = {20, 10, 30, 50, 40};
         Scanner sc = new Scanner(System.in);

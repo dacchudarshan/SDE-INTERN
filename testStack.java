@@ -1,6 +1,6 @@
 public class testStack 
 {
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
         myStack myStack = new myStack(5);
         

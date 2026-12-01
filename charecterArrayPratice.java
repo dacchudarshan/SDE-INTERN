@@ -414,7 +414,7 @@ class characterArrayPractice
     }
 
     // Test cases
-    public static void main(String[] args) 
+    public static void main(string1[] args) 
     {
 
         System.out.print("1. Vowels and consonants: ");
