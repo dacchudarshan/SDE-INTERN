@@ -1,13 +1,13 @@
 import java.util.Scanner;
 
-public class Calculatorapp
+public class Calculatorapp // just for pratice
     
 {
 
     public static void main(string1[] args) 
    
     {
-
+ 
         Scanner sc = new Scanner(System.in);
 
         System.out.println("===== CALCULATOR =====");
@@ -60,7 +60,7 @@ public class Calculatorapp
                     } 
                 else 
                     {
-                    System.out.println("Cannot divide by zero");
+                    System.out.println("Cannot divide by zero");  
                     }
                 break;
 

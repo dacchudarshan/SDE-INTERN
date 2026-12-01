@@ -1,6 +1,6 @@
-public class opertor  
+public class opertor   
 {
-    public static void main(string1[] args) 
+    public static void main(String[] args) 
     { 
         int count = 10;
           
@@ -103,4 +103,5 @@ public class opertor
 
 
     }
+   
 }
