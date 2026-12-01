@@ -17,7 +17,7 @@ public class darshu
 
 
 //uisng * and / methods
-public class darshu
+class darshan
 
 {
     public static void main(String[]args)
@@ -33,7 +33,7 @@ public class darshu
     }
 }
 ///using XOR method
-public class darshu
+class darshan1
 {
     public static void main(String[]args)
     {
