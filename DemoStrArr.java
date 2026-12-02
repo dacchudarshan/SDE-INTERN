@@ -9,6 +9,7 @@ public class DemoStrArr
         // string also prints text as it object
         string1 name = "Darshan";
         System.out.println(name);
+        
 
         //int array gives address as per the length of the array
         int [] arr = {1, 2, 3};
