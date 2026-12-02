@@ -5,6 +5,7 @@ public class DemoStrArr
         // print text as it is
         char [] temp = {'A', 'B'};
         System.out.println( temp);
+        
 
         // string also prints text as it object
         string1 name = "Darshan";
