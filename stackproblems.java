@@ -2,6 +2,7 @@ public class stackproblems
 {
     public static void main(String[] args)
     {
+        
     }
 
     boolean isBalancedExpression(String exp)
