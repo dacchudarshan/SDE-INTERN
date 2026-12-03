@@ -15,6 +15,7 @@ public class stackproblems
 
        for (int i = 0; i < exp.length(); i++)
        {
+           
         char ch = exp.charAt(i);
         if(ch =='(')
         {
