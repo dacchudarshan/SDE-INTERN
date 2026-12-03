@@ -23,6 +23,7 @@ public class stackproblems
             continue;
         }
         else if(ch == ')')
+            
         {
             if(myStack.peek() == -1)
             {
