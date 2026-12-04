@@ -20,7 +20,7 @@ public class dhurandhar
                 message[i] == 'O'|| message[i] == 'U')
             {
                 message[i] = '*';
-            }
+            }  
         }
     }
     
