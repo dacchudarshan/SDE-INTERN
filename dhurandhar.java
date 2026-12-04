@@ -1,7 +1,7 @@
 public class dhurandhar
 {
     public static void print(char[] message)
-    {
+    { 
         for(char ch : message)
         {
             System.out.print(ch);
