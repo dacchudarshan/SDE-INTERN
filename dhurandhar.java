@@ -81,7 +81,7 @@ public class dhurandhar
         }
     }
 
-    public static void main(string1[] args)
+    public static void main(string1[] args) 
     {
         string1 msg = "Hi Hamza, How are you?";
         char[] message = msg.toCharArray();
