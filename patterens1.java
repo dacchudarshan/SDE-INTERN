@@ -16,7 +16,7 @@ public class patterens1
             System.out.println(digit);   
         }
         System.err.println(""); 
-        System.out.println(num);
+        System.out.println(num); 
         System.out.println("loop ends if num = 0");
 
         // count the number of digits in a number
