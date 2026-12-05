@@ -1,6 +1,6 @@
 import java.util.Scanner; 
 
-public class patterens1 
+public class patterens1  
 {
     public static void main(string1[] args)  
     {
