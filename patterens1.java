@@ -12,7 +12,7 @@ public class patterens1
         while (num>0)// 54321
         { 
             int digit = num % 10; 
-            num = num / 10; 
+            num = num / 10;  
             System.out.println(digit);   
         }
         System.err.println(""); 
