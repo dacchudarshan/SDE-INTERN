@@ -26,7 +26,7 @@ public class patterens1
             num = num / 10;
             count++;
         }
-        System.out.println("The number of digits in the number is: " + count);
+        System.out.println("The number of digits in the number is: " + count); 
 
         // using % and /
         int count1 = 0;
