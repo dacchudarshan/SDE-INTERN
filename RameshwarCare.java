@@ -1,7 +1,7 @@
 import java.util.Arrays;
 public class RameshwarCare 
 {
-    static int minimumSeats(int[] arrivalTimes)
+    static int minimumSeats(int[] arrivalTimes) 
     {
         int[] time = new int[arrivalTimes.length];
 
