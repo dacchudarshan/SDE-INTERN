@@ -44,5 +44,5 @@ public class RameshwarCare
 
         System.out.println("Minimum seating capacity: " + minimumSeats(arrival));
     }
-}
+} 
 
