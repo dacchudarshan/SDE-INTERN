@@ -6,7 +6,7 @@ public class RameshwarCare
         int[] time = new int[arrivalTimes.length];
 
         // Convert HHMM into total minutes
-        for (int i = 0; i < arrivalTimes.length; i++)
+        for (int i = 0; i < arrivalTimes.length; i++) 
         {
             int departureTime = arrivalTimes[i]; 
             int hours = departureTime / 100;
