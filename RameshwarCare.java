@@ -12,7 +12,7 @@ public class RameshwarCare
             int hours = departureTime / 100;
             int minutes = departureTime % 100; 
 
-            time[i] = hours * 60 + minutes;
+            time[i] = hours * 60 + minutes; 
         }
 
         Arrays.sort(time);
