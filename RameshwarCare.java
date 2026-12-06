@@ -30,7 +30,7 @@ public class RameshwarCare
             int occupied = right - left + 1;
 
             if (occupied > maxSeats)
-            {
+            { 
                 maxSeats = occupied;
             }
         }
