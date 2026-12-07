@@ -5,7 +5,7 @@ public class octal
     public static void main(string1[] args) 
     {   
         // //octal number checking 
-        Scanner sc = new Scanner(System.in); 
+        Scanner sc = new Scanner(System.in);  
         System.out.print("Enter an octal number: ");
         String octal = sc.nextLine();
 
