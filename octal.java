@@ -32,7 +32,7 @@ public class octal
         sc.close();
 
         // octal to decimal conversion
-        int decimalValue = 0;
+        int decimalValue = 0; 
         int base = 1; // 8^0
 
         for (int i = octal.length() - 1; i >= 0; i--) 
