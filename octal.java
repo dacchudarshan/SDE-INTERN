@@ -1,4 +1,5 @@
 import java.util.Scanner; 
+
 public class octal  
 { 
     public static void main(string1[] args) 
