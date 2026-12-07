@@ -11,7 +11,7 @@ public class octal
 
         boolean decimal = true;
 
-        for (int i = 0; i < octal.length(); i++) 
+        for (int i = 0; i < octal.length(); i++)  
         {
             char c = octal.charAt(i); 
             if (c < '0' || c > '7')     
