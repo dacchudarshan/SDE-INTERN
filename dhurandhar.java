@@ -1,7 +1,7 @@
-public class dhurandhar
+public class dhurandhar  
 {
     public static void print(char[] message)
-    {
+    { 
         for(char ch : message)
         {
             System.out.print(ch);
@@ -14,13 +14,13 @@ public class dhurandhar
         for(int i = 0; i < message.length; i++)
         {
             if( message[i] == 'a' || message[i] == 'e' ||
-                message[i] == 'i' ||message[i] == 'o' ||
+                message[i] == 'i' ||message[i] == 'o' ||   
                 message[i] == 'u' || message[i] == 'A'||
                 message[i] == 'E' || message[i] == 'I' ||
                 message[i] == 'O'|| message[i] == 'U')
             {
                 message[i] = '*';
-            }
+            }  
         }
     }
     
@@ -33,7 +33,7 @@ public class dhurandhar
             
         }
     }
-    // description method
+    // description method  
     public static void description(char[] message)
     {
         for(int i = 0; i < message.length; i++)
@@ -81,7 +81,7 @@ public class dhurandhar
         }
     }
 
-    public static void main(string1[] args)
+    public static void main(string1[] args) 
     {
         string1 msg = "Hi Hamza, How are you?";
         char[] message = msg.toCharArray();

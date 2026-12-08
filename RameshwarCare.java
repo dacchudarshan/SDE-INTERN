@@ -1,18 +1,18 @@
 import java.util.Arrays;
 public class RameshwarCare 
 {
-    static int minimumSeats(int[] arrivalTimes)
+    static int minimumSeats(int[] arrivalTimes) 
     {
         int[] time = new int[arrivalTimes.length];
 
         // Convert HHMM into total minutes
-        for (int i = 0; i < arrivalTimes.length; i++)
+        for (int i = 0; i < arrivalTimes.length; i++) 
         {
             int departureTime = arrivalTimes[i]; 
             int hours = departureTime / 100;
             int minutes = departureTime % 100; 
 
-            time[i] = hours * 60 + minutes;
+            time[i] = hours * 60 + minutes; 
         }
 
         Arrays.sort(time);
@@ -30,7 +30,7 @@ public class RameshwarCare
             int occupied = right - left + 1;
 
             if (occupied > maxSeats)
-            {
+            { 
                 maxSeats = occupied;
             }
         }
@@ -44,5 +44,5 @@ public class RameshwarCare
 
         System.out.println("Minimum seating capacity: " + minimumSeats(arrival));
     }
-}
+} 
 

@@ -1,7 +1,12 @@
 import java.util.Scanner; 
-public class patterens1 
+
+public class patterens1  
 {
+<<<<<<< HEAD
     public static void main(String[] args) 
+=======
+    public static void main(string1[] args)  
+>>>>>>> d3af5b24b8a6475a69680a60fdbe90349b954028
     {
         // print the number in reverse order 
         Scanner sc = new Scanner(System.in);
@@ -11,11 +16,11 @@ public class patterens1
         while (num>0)// 54321
         { 
             int digit = num % 10; 
-            num = num / 10;
+            num = num / 10;  
             System.out.println(digit);   
         }
         System.err.println(""); 
-        System.out.println(num);
+        System.out.println(num); 
         System.out.println("loop ends if num = 0");
 
         // count the number of digits in a number
@@ -25,7 +30,7 @@ public class patterens1
             num = num / 10;
             count++;
         }
-        System.out.println("The number of digits in the number is: " + count);
+        System.out.println("The number of digits in the number is: " + count); 
 
         // using % and /
         int count1 = 0;

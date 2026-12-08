@@ -2,10 +2,11 @@ public class stackproblems
 {
     public static void main(String[] args)
     {
+        
     }
 
     boolean isBalancedExpression(String exp)
-    {
+    { 
        if (exp == null)
            return false;
         
@@ -14,6 +15,7 @@ public class stackproblems
 
        for (int i = 0; i < exp.length(); i++)
        {
+           
         char ch = exp.charAt(i);
         if(ch =='(')
         {
@@ -21,6 +23,7 @@ public class stackproblems
             continue;
         }
         else if(ch == ')')
+            
         {
             if(myStack.peek() == -1)
             {

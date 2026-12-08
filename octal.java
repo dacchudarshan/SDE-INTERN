@@ -1,16 +1,17 @@
 import java.util.Scanner; 
-public class octal 
+
+public class octal  
 { 
     public static void main(string1[] args) 
     {   
         // //octal number checking 
-        Scanner sc = new Scanner(System.in);
+        Scanner sc = new Scanner(System.in);  
         System.out.print("Enter an octal number: ");
         String octal = sc.nextLine();
 
         boolean decimal = true;
 
-        for (int i = 0; i < octal.length(); i++) 
+        for (int i = 0; i < octal.length(); i++)  
         {
             char c = octal.charAt(i); 
             if (c < '0' || c > '7')     
@@ -31,11 +32,11 @@ public class octal
         sc.close();
 
         // octal to decimal conversion
-        int decimalValue = 0;
+        int decimalValue = 0; 
         int base = 1; // 8^0
 
         for (int i = octal.length() - 1; i >= 0; i--) 
-        {  
+        {    
             int digit = octal.charAt(i) - '0';
             decimalValue += digit * base; 
             base *= 8;
