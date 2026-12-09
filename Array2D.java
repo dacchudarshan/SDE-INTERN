@@ -18,7 +18,7 @@ public class Array2D
     {
         for(int row = 0; row < array.length; row++)
         {
-            if(row == rowNumber)
+            if(row == rowNumber) 
             {
                 for(int col = 0; col < array[row].length; col++)
                 {
