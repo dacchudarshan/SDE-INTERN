@@ -1,4 +1,4 @@
-public class Array2D
+public class Array2D 
 {
     // write a function to print 3*3 2D integer array 
     public static void printArray(int[][] arr) 
