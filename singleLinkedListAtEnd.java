@@ -42,7 +42,11 @@ public class singleLinkedListAtEnd
             return head;
         }
     }
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
 
         Node head = null;

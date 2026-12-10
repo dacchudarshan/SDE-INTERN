@@ -343,7 +343,11 @@ public class IntegerArrayPractice
             }
     }
 
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
         IntegerArrayPractice obj = new IntegerArrayPractice();
 

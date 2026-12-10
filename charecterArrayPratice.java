@@ -414,7 +414,11 @@ class characterArrayPractice
     }
 
     // Test cases
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
 
         System.out.print("1. Vowels and consonants: ");

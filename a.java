@@ -17,7 +17,11 @@ public class a {
             return result;
         }
 
+<<<<<<< HEAD
         public static void main(string1[] args) {
+=======
+        public static void main(String[] args) {
+>>>>>>> backup-before-sync
             char[] arr = {'c', 'o',
                 'd', 'e'};
 

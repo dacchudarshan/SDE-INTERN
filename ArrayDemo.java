@@ -1,6 +1,10 @@
 public class ArrayDemo
 {
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
         MyArray myArray = new MyArray();
         System.err.println("initial Array");

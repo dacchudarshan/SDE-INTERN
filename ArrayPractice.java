@@ -113,7 +113,11 @@ public class ArrayPractice
     }
 
 
+<<<<<<< HEAD
     public static void main(string1[] args)
+=======
+    public static void main(String[] args)
+>>>>>>> backup-before-sync
     {
         // Create object
         ArrayPractice obj = new ArrayPractice();

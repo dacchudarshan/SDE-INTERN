@@ -1,7 +1,11 @@
 // single linked list
 public class singleLinkedList
 {
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
         Node head = null;
         printList(head);

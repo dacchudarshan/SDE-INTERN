@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 public class Node
 {
     //this represents a node of the queue
@@ -10,4 +11,11 @@ public class Node
         this.next= null;
     }
 
+=======
+// simple single list node class
+public class Node 
+{
+    int data;
+    Node next;
+>>>>>>> backup-before-sync
 }

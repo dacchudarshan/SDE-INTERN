@@ -12,7 +12,10 @@ public class stackPrice
             {
                 minPrice = price;
             } 
+<<<<<<< HEAD
                 
+=======
+>>>>>>> backup-before-sync
             else if (price - minPrice > maxPrice) 
             {
                 maxPrice = price - minPrice;

@@ -36,7 +36,11 @@ class Solution
         return new int[]{vowels, consonants};
     }
 
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     { 
         char[] letters = {'A', 'p', 'P', 'l', 'e'};
 

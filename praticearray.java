@@ -28,7 +28,11 @@ public class praticearray
         System.out.println();
     }
 
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
         int arr[]= {10,20,30,40,50};
         System.err.println("\nleft to right");

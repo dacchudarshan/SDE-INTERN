@@ -30,7 +30,11 @@ public class Problemarray
             }
         }
     }
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
         int arrary [] = {20, 10, 30, 50, 40};
         Scanner sc = new Scanner(System.in);

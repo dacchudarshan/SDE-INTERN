@@ -29,7 +29,11 @@ public class selectionSortingArray
         System.out.println();
     }
 
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
         int array[] = { 9, 2, 16, 6, 13 }; // original array
 

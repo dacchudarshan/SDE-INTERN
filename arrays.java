@@ -21,7 +21,11 @@
 // given a array and differne smallest and largest
 class Difference 
 {
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
         int[] arr = {4, 10, 26, 1, 5}; //initialize array
 

@@ -22,7 +22,11 @@ public class bubbleSort
                 }
     }
 
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
         System.out.println("Original array: ");
         // printArray(new int[]{5,4,3,2,1}); //print original array

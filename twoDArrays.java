@@ -263,7 +263,11 @@ public class twoDArrays
     }
 
     // Main method 
+<<<<<<< HEAD
      public static void main(string1[] args)
+=======
+     public static void main(String[] args)
+>>>>>>> backup-before-sync
     {
         int[][] array = {{3,5,9},{7,6,2},{4,8,1}};
 

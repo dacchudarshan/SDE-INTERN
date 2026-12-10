@@ -5,7 +5,11 @@ public class JavaPracticeWorkbook
 
     static Scanner sc = new Scanner(System.in);
 
+<<<<<<< HEAD
     public static void main(string1[] args) 
+=======
+    public static void main(String[] args) 
+>>>>>>> backup-before-sync
     {
 
         // 1
@@ -176,10 +180,17 @@ public class JavaPracticeWorkbook
     {
 
         System.out.print("Enter username: ");
+<<<<<<< HEAD
         string1 username = sc.next();
 
         System.out.print("Enter password: ");
         string1 password = sc.next();
+=======
+        String username = sc.next();
+
+        System.out.print("Enter password: ");
+        String password = sc.next();
+>>>>>>> backup-before-sync
 
         if (username.equals("admin") &&
             password.equals("java123"))
@@ -518,7 +529,11 @@ public class JavaPracticeWorkbook
     {
 
         System.out.print("Enter student name: ");
+<<<<<<< HEAD
         string1 name = sc.next();
+=======
+        String name = sc.next();
+>>>>>>> backup-before-sync
 
         System.out.println("Enter five marks:");
 
@@ -542,7 +557,11 @@ public class JavaPracticeWorkbook
                            grade(percentage));
     }
 
+<<<<<<< HEAD
     static string1 grade(int percentage) 
+=======
+    static String grade(int percentage) 
+>>>>>>> backup-before-sync
     {
 
         if (percentage >= 90)
@@ -684,7 +703,11 @@ public class JavaPracticeWorkbook
     static void librarySearch() 
     {
 
+<<<<<<< HEAD
         string1[] books = 
+=======
+        String[] books = 
+>>>>>>> backup-before-sync
         {
             "Java",
             "Python",
@@ -694,7 +717,11 @@ public class JavaPracticeWorkbook
         };
 
         System.out.print("Enter book name: ");
+<<<<<<< HEAD
         string1 search = sc.next();
+=======
+        String search = sc.next();
+>>>>>>> backup-before-sync
 
         boolean found = false;
 
@@ -802,7 +829,11 @@ public class JavaPracticeWorkbook
     {
 
         System.out.print("Enter student name: ");
+<<<<<<< HEAD
         string1 name = sc.next();
+=======
+        String name = sc.next();
+>>>>>>> backup-before-sync
 
         System.out.println("Enter five marks:");
 
@@ -913,8 +944,13 @@ public class JavaPracticeWorkbook
     static void loginSystem() 
     {
 
+<<<<<<< HEAD
         string1 correctUser = "admin";
         string1 correctPass = "java123";
+=======
+        String correctUser = "admin";
+        String correctPass = "java123";
+>>>>>>> backup-before-sync
 
         boolean success = false;
 
@@ -922,10 +958,17 @@ public class JavaPracticeWorkbook
             {
 
             System.out.print("Username: ");
+<<<<<<< HEAD
             string1 user = sc.next();
 
             System.out.print("Password: ");
             string1 pass = sc.next();
+=======
+            String user = sc.next();
+
+            System.out.print("Password: ");
+            String pass = sc.next();
+>>>>>>> backup-before-sync
 
             if (user.equals(correctUser) &&
                 pass.equals(correctPass)) 
