@@ -22,7 +22,7 @@ public class CompareElement
             }
         }
     }
-
+ 
 <<<<<<< HEAD
     public static void main(string1[] args) 
 ======= 
