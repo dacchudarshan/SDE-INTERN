@@ -7,7 +7,7 @@ public class CompareElement
             {
             for (int j = 0; j < arr.length; j++) //inner loop  
                 {
-                if (arr[i] > arr[j]) //compare elements
+                if (arr[i] > arr[j]) //compare elements 
                     {
                     System.out.println(arr[i] + " > " + arr[j]); 
                     }
