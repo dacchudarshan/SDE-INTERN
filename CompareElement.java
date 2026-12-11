@@ -2,7 +2,7 @@ public class CompareElement
 {
     // pick 1 element compare with all 
     public void compare(int[] arr) 
-    {
+    { 
         for (int i = 0; i < arr.length; i++) //outer loop
             {
             for (int j = 0; j < arr.length; j++) //inner loop
