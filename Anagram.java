@@ -10,7 +10,7 @@ public class Anagram
             return false;
         }
 
-        boolean isValid = true;
+        boolean isValid = true; 
 
         HashMap<Character, Integer> map1 = new HashMap<>();
         //HashMap<Character, Integer> map2 = new HashMap<>();
