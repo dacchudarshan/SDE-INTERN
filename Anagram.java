@@ -1,7 +1,7 @@
 import java.util.*;  
  
 public class Anagram   
-{
+{ 
 
     public static boolean isAnagram(String s, String t) {
 
