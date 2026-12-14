@@ -11,7 +11,7 @@ public class Array2D
             }
             System.out.println();
         }
-    }
+    } 
 
     // print any row of 2D array in two for loop
     public static void printRow(int[][] array, int rowNumber)
