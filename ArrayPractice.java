@@ -17,7 +17,7 @@ public class ArrayPractice
         System.out.println("1. Average = " + avg);
     }
 
-
+ 
     // 2. Count +, - and 0 elements
     void countElements()
     {
