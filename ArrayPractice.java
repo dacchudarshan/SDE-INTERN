@@ -11,7 +11,7 @@ public class ArrayPractice
         {
             sum = sum + i;
         }
-
+ 
         double avg = (double) sum / arr.length;
 
         System.out.println("1. Average = " + avg);
