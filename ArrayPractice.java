@@ -8,7 +8,7 @@ public class ArrayPractice
         int sum = 0;
 
         for (int i : arr)
-        {
+        { 
             sum = sum + i;
         }
  
