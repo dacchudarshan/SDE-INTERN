@@ -2,7 +2,7 @@ public class ArrayPractice
 {
     // 1. Find the average of elements
     void average()
-    {
+    { 
         int arr[] = {10, 20, 30, 40, 50};
 
         int sum = 0;
