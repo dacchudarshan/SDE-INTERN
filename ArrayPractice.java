@@ -1,4 +1,4 @@
-public class ArrayPractice
+public class ArrayPractice 
 {
     // 1. Find the average of elements
     void average()
