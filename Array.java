@@ -16,7 +16,7 @@ public class Array
 
        System.err.println("arr: "+arr1); // hash value
        System.err.println("arr: "+Arrays.toString(arr1));// defeault value 00
-
+ 
 
         int arr2[] =  new int[]{11, 2 ,5};
 
