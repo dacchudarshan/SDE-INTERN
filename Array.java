@@ -4,7 +4,7 @@ import java.util.Arrays;
 public class Array   
     
 {
-    public static void main(string1[]args)
+    public static void main(string1[]args) 
     {
        // int arr[5]; wrong
     //    int arr[]= new int[5];
