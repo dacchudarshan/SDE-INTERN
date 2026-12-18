@@ -3,7 +3,7 @@ import java.util.Scanner;
 public class Calculatorapp // just for pratice
     
 {
-
+ 
     public static void main(string1[] args) 
    
     {
