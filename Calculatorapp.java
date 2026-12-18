@@ -64,7 +64,7 @@ public class Calculatorapp // just for pratice
                     }
                 break;
 
-            case 5:
+            case 5: 
                 result = num1 % num2;
                 System.out.println("Modulus = " + result);
                 break;
