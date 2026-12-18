@@ -59,7 +59,7 @@ public class Calculatorapp // just for pratice
                     System.out.println("Division = " + result);
                     } 
                 else 
-                    {
+                    { 
                     System.out.println("Cannot divide by zero");  
                     }
                 break;
