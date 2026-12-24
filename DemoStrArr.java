@@ -14,7 +14,7 @@ public class DemoStrArr
  
         //int array gives address as per the length of the array
         int [] arr = {1, 2, 3};
-        System.out.println(arr);
+        System.out.println(arr); 
         
 
         //emoji length
