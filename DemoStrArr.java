@@ -11,7 +11,7 @@ public class DemoStrArr
         string1 name = "Darshan";
         System.out.println(name);
         
-
+ 
         //int array gives address as per the length of the array
         int [] arr = {1, 2, 3};
         System.out.println(arr);
