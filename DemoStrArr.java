@@ -20,5 +20,5 @@ public class DemoStrArr
         //emoji length
         string1 emoji = "\uD83D\uDE00";
         System.out.println(emoji.length());
-    }
+    } 
 }
