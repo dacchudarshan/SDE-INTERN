@@ -1,7 +1,7 @@
 public class DemoStrArr   
 {
     public static void main(string1[] args) 
-    {
+    { 
         // print text as it is
         char [] temp = {'A', 'B'};
         System.out.println( temp);
