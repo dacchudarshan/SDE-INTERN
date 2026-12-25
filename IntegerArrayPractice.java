@@ -117,7 +117,7 @@ public class IntegerArrayPractice
     {
         int days = 0, best = arr[0];
         for (int n : arr) {
-            if (n > 10000) days++;
+            if (n > 10000) days++; 
             if (n > best) best = n;
         }
         return new int[]{days, best};
