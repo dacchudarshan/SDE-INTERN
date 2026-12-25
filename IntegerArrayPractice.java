@@ -148,7 +148,7 @@ public class IntegerArrayPractice
 
     // 15. 10% discount if total is above 1000
     double amountToPay(int[] arr) 
-    {
+    { 
         int sum = 0;
         for (int n : arr) sum += n;
         return sum > 1000 ? sum * 0.90 : sum;
