@@ -15,7 +15,7 @@ public class IntegerArrayPractice
         return new int[]{odd, even};
     }
 
-    // 2. Average marks
+    // 2. Average marks 
     double average(int[] arr) 
     {
         int sum = 0;
