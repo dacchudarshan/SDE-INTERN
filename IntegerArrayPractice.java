@@ -22,7 +22,7 @@ public class IntegerArrayPractice
         for (int n : arr) sum += n;
         return (double) sum / arr.length;
     }
-
+ 
     // 3. Numbers greater than 50 and less than 100
     int[] filterNumbers(int[] arr) 
     {
