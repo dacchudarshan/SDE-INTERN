@@ -41,7 +41,7 @@ public class IntegerArrayPractice
     // 4. Difference between largest and smallest
     int difference(int[] arr) 
     {
-        int max = arr[0], min = arr[0];
+        int max = arr[0], min = arr[0]; 
         for (int n : arr) 
             {
             if (n > max) max = n;
